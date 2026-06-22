@@ -1,0 +1,13 @@
+{
+  "name": "blood-line-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix ./blood-connect run dev",
+    "build": "npm --prefix ./blood-connect run build",
+    "start": "npm --prefix ./blood-connect run start",
+    "lint": "npm --prefix ./blood-connect run lint"
+  },
+  "dependencies": {
+    "libphonenumber-js": "^1.13.7"
+  }
+}
